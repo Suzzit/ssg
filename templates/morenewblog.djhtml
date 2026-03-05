@@ -1,0 +1,5 @@
+{% extends 'base.djhtml' %}
+
+{% block content %}
+    <h1>this must work</h1>
+{% endblock %}
